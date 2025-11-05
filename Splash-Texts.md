@@ -3,6 +3,8 @@
 |-------------|---------|
 | Click anywhere to play! | The message that displayed before splash text existed |
 | Ready! | No meaning |
+| Are you in or out?| |
+| Ready when you are.| |
 | Tune in! | Reference to Hideki Naganuma - Rock It On
 | Turn on! |
 | Tune in, turn on |
@@ -37,22 +39,21 @@
 | Man, it is a HOT one today. | Reference to Breakdance Beach |
 | It's been so long | Reference to The Living Tombstone - Five Nights at Freddy's 2 |
 | Rannygazoo, let's have a tune! | Reference to The Avalanches - Frontier Psychiatrist |
+| Hey! Wanna listen to some tunes?| Reference to Angry Videogame Nerd (Bill & Ted's Excellent Adventure (NES)) |
 
 I forgot the references to these. Please let me know if you know what these are referencing.
-- Are you in or out?
 - Zero mistakes. [possibly some rhythm game?]
 - Keep on running...
 - It's time.
-- Ready when you are.
 
 # Halloween
 | Splash Text | Meaning |
 |-------------|---------|
 | BOO! | Halloween |
-| Trick-or-Treat | Halloween |
-| Happy Halloween! | Halloween |
-| Muhuhahahaha!!! | Halloween |
-| oooOOooOOoOooooOo spooky | Halloween |
+| Trick-or-Treat |  |
+| Happy Halloween! |  |
+| Muhuhahahaha!!! |  |
+| oooOOooOOoOooooOo spooky |  |
 | Rocker beware, you're in for a scare! | Reference to Goosebumps' intro song |
 | Submitted for the approval of The Place, I call this song... | Reference to Are You Afraid of the Dark? |
 | Like Zoinks! | Shaggy from Scooby-Doo's catchphrase |
