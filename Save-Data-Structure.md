@@ -29,7 +29,7 @@ startup: {
 	startup_volume: 100,
 	startup_radio: "PLGgeOJev8QMT_4I6NP_BmgSUpQkiTddNf",
 	startup_radio_2k: "fungiradio",
-	event: true,
+	startup_event: true,
 	saveprogress_enabled: false,
 	saveprogress_index: 0
 },
@@ -66,7 +66,7 @@ extra: {
 * `startup.startup_volume` [num]: What volume to startup on,
 * `startup.startup_radio ` [string]: The radio you startup on,
 * `startup.startup_radio_2k` [string]: The radio you startup on FR2k,
-* `startup.event` [bool]: Whether to always start on event radio.
+* `startup.startup_event` [bool]: Whether to always start on event radio.
 * `startup.saveprogress_enabled` [bool]: Whether FR2k save progress is enabled.
 * `startup.saveprogress_index` [num]: What index of your FR2k save progress to load at startup.
 
