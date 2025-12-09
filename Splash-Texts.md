@@ -55,7 +55,7 @@ I forgot the references to these. Please let me know if you know what these are 
 | Muhuhahahaha!!! |  |
 | oooOOooOOoOooooOo spooky |  |
 | Rocker beware, you're in for a scare! | Reference to Goosebumps' intro song |
-| Submitted for the approval of The Place, I call this song... | Reference to Are You Afraid of the Dark? |
+| Submitted for the approval of The Place, I call this song... | Reference to Are You Afraid of the Dark? |
 | Like Zoinks! | Shaggy from Scooby-Doo's catchphrase |
 | Jeepers! | Daphne from Scooby-Doo's catchphrase |
 | Jinkies! | Velma from Scooby-Doo's catchphrase |
@@ -67,3 +67,36 @@ I forgot the references to these. Please let me know if you know what these are 
 | Dear all trick-or-treaters... | Reference to DigBar's Randy songs |
 | Seal your doom tonight! | Reference to Andrew Gold - Spooky Scary Skeletons |
 | Do you like scary songs? | Reference to Scream (1996) |
+
+# Christmas
+| Splash Text | Meaning |
+|-------------|---------|
+| Merry Christmas! | Christmas Greeting |
+| Happy Holidays! | Xmas Greeting! |
+| ho ho ho! | Santa's laugh |
+| It's the most wonderful time! | Reference to the song It's the Most Wonderful Time of the Year |
+| Time to jingle bell ROCK!!! | Reference to Jingle Bell Rock |
+| The jingle-hop has begun! |  |
+| Let it snow! | Reference to the song of the same name |
+| It's time! | Reference to the Mariah Carey defrosting meme |
+| Is that a giant sack!? | Reference to Element Animation - What's in my Big Sack |
+| You're so easy to distract! |  |
+| Ladies and Gentleman, Jesus Christ on the Electric Guitar! | Reference to Nostalgia Critic - I F-ing Love Christmas |
+| I'll let it ruin my life, making it the best Christmas, yet! |  |
+| You better watch out! | Reference to Santa Claus is Coming to Town |
+| You better not cry! |  |
+| You better not pout! |  |
+| Every smile makes it all worthwhile! | Reference to Christmas Time is Killing Us from Family Guy |
+| Don't be a jerk! | Reference to the Spongebob song of the same name |
+| Shopping, Decorating, and Plenty of Snow! | Reference to The Very First Christmas to Me from Spongebob Squarepants |
+| Sweet Silver Bells! | Reference to Carol of the Bells |
+| Ding-dong-ding-dong that is their song |  |
+| falalalalalalalala | Reference to Deck the Halls |
+| You're here where you should be! | Reference to Kelly Clarkson - Underneath the Tree |
+| Oh, what the heck, kickline! | Reference to I Really Don't Hate Christmas from Phineas and Ferb |
+| Happy birthday! | Reference to Frosty the Snowman (the cartoon) |
+| Thumpidee-Thump-Thump | Reference to Frosty the Snowman (the song) |
+| I want a violent, deadly animal for Christmas | Reference to Gayla Peevey - I Want a Hippopotamus for Christmas |
+| All is calm, all is right! | Reference to Silent Night |
+| The button has been pressed! | Reference to Weird Al - Christmas at Ground Zero |
+| Make my wish come true! | Reference to Mariah Carey - All I want for Christmas is You |
