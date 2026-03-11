@@ -40,9 +40,9 @@
 | It's been so long | Reference to The Living Tombstone - Five Nights at Freddy's 2 |
 | Rannygazoo, let's have a tune! | Reference to The Avalanches - Frontier Psychiatrist |
 | Hey! Wanna listen to some tunes?| Reference to Angry Videogame Nerd (Bill & Ted's Excellent Adventure (NES)) |
+| Zero Mistakes. | A reference to [this video](https://www.youtube.com/watch?v=-vUgnmKEMII) |
 
 I forgot the references to these. Please let me know if you know what these are referencing.
-- Zero mistakes. [possibly some rhythm game?]
 - Keep on running...
 - It's time.
 
