@@ -54,6 +54,7 @@ I forgot the references to these. Please let me know if you know what these are 
 | Happy Halloween! |  |
 | Muhuhahahaha!!! |  |
 | oooOOooOOoOooooOo spooky |  |
+| Fungi Radio is not responsible for bites, decapitations, or fleas! |  |
 | Rocker beware, you're in for a scare! | Reference to Goosebumps' intro song |
 | Submitted for the approval of The Place, I call this song... | Reference to Are You Afraid of the Dark? |
 | Like Zoinks! | Shaggy from Scooby-Doo's catchphrase |
@@ -67,6 +68,14 @@ I forgot the references to these. Please let me know if you know what these are 
 | Dear all trick-or-treaters... | Reference to DigBar's Randy songs |
 | Seal your doom tonight! | Reference to Andrew Gold - Spooky Scary Skeletons |
 | Do you like scary songs? | Reference to Scream (1996) |
+| Freaky Deaky! | Reference to Fries On The Side - Freaky Deaky Castle |
+| We got bats! |  |
+| One good scare ought to do you some good! | Reference to One Good Scare from Phineas and Ferb|
+| Boo! Boo I say! |  |
+| IT'S ALIVE! | Reference to Frankenstein |
+| Reality's an illusion, the universe is a hologram, buy gold, bye! | Reference to Gravity Falls |
+| It's been so long! | Reference to The Living Tombstone - It’s Been So Long |
+| Join us, be our friend! | Reference to The Living Tombstone - Five Nights at Freddy's |
 
 # Christmas
 | Splash Text | Meaning |
